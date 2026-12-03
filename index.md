@@ -62,6 +62,8 @@ Thank you for considering a submission to our conference. We invite paper submis
 
 ### Submission is an Easy 3-Step Process:
 
+**Submissions will open on Wednesday, December 16.**
+
 1. Develop your manuscript (for papers) or abstract (for proposals for panels, tutorials, workshops, or posters). Papers must be 10 pages or less.
 
 1. Make sure that your submission is properly formatted to CCSC’s guidelines, in length and layout. To do so, please visit [this repository for sample templates and additional instructions](https://ccsc-journal.github.io/ccsc-editor/authors.html).
@@ -190,12 +192,14 @@ conferences, please contact [Gabe Ferrer](https://www.hendrix.edu/mathcs/profile
 | Position  | Volunteer | Institution |
 |:------|:------|
 | Conference Chair         | Mario Guimares | Southeast Missouri State University |
-| Papers Co-Chair         | Robin Ghosh | Arkansas Tech University |
-| Papers Co-Chair         | Kriti Chauhan | Austin Peay State University |
+| Papers Chair         | Kriti Chauhan | Austin Peay State University |
 | Posters Chair | TBA |  |
 | Workshops/Tutorials/Panels Chair | TBA |  |
 | Exhibitors Chair | TBA |  |
 | Publicity Chair | TBA |  |
+| Programming Contest Co-Chairs | Bob Lowe | UT-Martin |
+| | Ziping Liu | Southeast Missouri State University |
+| | Juefei Yuan | Southeast Missouri State University |
 
 # <a name="sponsors">Sponsors</a>
 

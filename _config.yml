@@ -53,6 +53,8 @@ navigation:
     url: '#committee'
   - title: Archive
     subfolderitems:
+      - page: 2027
+        url: '/'
       - page: 2026
         url: '2026/'
  
