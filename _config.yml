@@ -54,7 +54,7 @@ navigation:
   - title: Archive
     subfolderitems:
       - page: 2027
-        url: '/'
+        url: 'https://ccsc-midsouth.github.io/'
       - page: 2026
         url: '2026/'
  
